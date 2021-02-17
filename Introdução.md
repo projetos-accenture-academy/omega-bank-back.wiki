@@ -1,0 +1,3 @@
+Este repositório aloca o projeto final de backend desenvolvido durante o treinamento Accenture Academy realizado pela Gama Academy.
+
+O escopo do projeto consiste no desenvolvimento de um banco fictício que oferte operações de transações entre contas, além do fornecimento de um relatório de extratos por período. Onde cada lançamento é associado à um plano de contas, uma categorização dos lançamentos realizados. Os lançamentos são transações divididas em receitas, despesas e transferências.
