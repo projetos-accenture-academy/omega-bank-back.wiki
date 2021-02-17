@@ -1,1 +1,7 @@
-Welcome to the omega-bank-back wiki!
+Bem vindo ao repositório do grupo Ômega, abaixo estão descritos os meios de acesso à informações sobre o projeto desenvolvido, e logo em seguida uma exemplificação do fluxo de uso da nossa API;
+
+## Mapa do site:
+
+* Na página [Introdução](https://github.com/projetos-accenture-academy/omega-bank-back/wiki/Introdução) está uma breve introdução do escopo base do projeto.
+* Na página [Autores e participação](https://github.com/projetos-accenture-academy/omega-bank-back/wiki/Autores-e-Participa%C3%A7%C3%A3o) são apresentados os integrantes que trabalharam no projeto, além de suas responsabilidades como parte dele.
+* Na página [Funcionalidades do sistema](https://github.com/projetos-accenture-academy/omega-bank-back/wiki/Funcionalidades-do-sistema) está o resumo das funcionalidades implementadas para acesso através de uma API REST.
