@@ -1,0 +1,22 @@
+A seguintes funcionalidades foram implementadas para serem utilizadas como uma API:
+
+- Usuários
+	- Cadastro de usuários
+	- Busca de usuários por id
+	- Busca de usuário por login
+- Plano de contas
+        - Consulta, edição e cadastro de plano de constas por usuário
+- Contas
+	- Cadastro de contas
+	- Busca de contas pelo seu numero
+	- Busca de contas por usuário cadastrado
+	- Remoção de conta
+- Lançamentos
+	- Cadastro de Lançamentos
+	- Busca de Lançamentos por ID
+	- Busca de Lançamentos por conta de origem
+	- Busca de Lançamentos por conta de destino
+	- Busca de Lançamentos por data
+	- Busca de Lançamentos por conta de origem dentro de um intervalo de datas
+	- Busca de Lançamentos por conta de destino dentro de um intervalo de datas
+- Consulta geral de lançamentos das contas (extrato) de um usuário
