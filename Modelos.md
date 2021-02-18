@@ -1,6 +1,5 @@
 # Modelos (models)
 
-Models que dão forma à regra de negócios:
 
 
 ### Usuario
