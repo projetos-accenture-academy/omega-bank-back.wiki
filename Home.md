@@ -2,7 +2,7 @@
 
 **Bem vindo ao repositório do grupo Ômega, abaixo estão descritos os meios de acesso à informações sobre o projeto desenvolvido, e logo em seguida uma exemplificação do fluxo de uso da nossa API**
 
-_Há uma breve introdução do escopo base do projeto, também são apresentados os integrantes que trabalharam no desenvolvimento da aplicação além de suas responsabilidades. Foi elaborado um resumo das funcionalidades implementadas para acesso através de uma API REST e  links do que foi utilizado para desenvolver a API._
+_Há uma breve introdução do escopo base do projeto, também são apresentados os integrantes que trabalharam no desenvolvimento da aplicação além de suas responsabilidades. Foi elaborado um resumo das funcionalidades implementadas para acesso através de uma **API REST** e  links do que foi utilizado para desenvolver a **API**._
 
 
 ## Mapa do site:
