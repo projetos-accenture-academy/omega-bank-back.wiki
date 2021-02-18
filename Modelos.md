@@ -31,9 +31,9 @@
 ### Plano de Conta
 
 > **Atributos**
-> - 
-> - 
-> -
+> - usuario_id
+> - descricao
+
 
 ***
 
@@ -41,6 +41,8 @@
 ### Lançamentos
 
 > **Atributos**
-> - 
-> - 
-> -
+> - id_plano_conta
+> - id_conta_origem
+> - id_conta_destino
+> - data (Date)
+> - valor
