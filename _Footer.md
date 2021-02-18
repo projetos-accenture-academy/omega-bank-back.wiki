@@ -1,0 +1,1 @@
+[api Banco  Ômega ](https://omegabank-backend.herokuapp.com/swagger-ui.html)
