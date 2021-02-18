@@ -1,8 +1,7 @@
-# Repositório api Banco Ômega
 
-<!--
-Bem vindo ao repositório do grupo Ômega, abaixo estão descritos os meios de acesso à informações sobre o projeto desenvolvido, e logo em seguida uma exemplificação do fluxo de uso da nossa API;
--->
+
+**Bem vindo ao repositório do grupo Ômega, abaixo estão descritos os meios de acesso à informações sobre o projeto desenvolvido, e logo em seguida uma exemplificação do fluxo de uso da nossa API**
+
 
 ## Mapa do site:
 <!--
