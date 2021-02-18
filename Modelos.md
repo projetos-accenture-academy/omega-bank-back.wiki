@@ -4,11 +4,11 @@
 
 ### Usuario
 > **Atributos**
-> *  cpf 
-> *  login 
-> *  nome 
-> *  senha
-> *  telefone
+> *  cpf :**String**
+> *  login :**String**    
+> *  nome :**String**     
+> *  senha :**String**    
+> *  telefone :**String** 
 
 
 
