@@ -23,14 +23,22 @@
 > - numero
 > - saldo
 > - descricao
+> - transactions
 > - usuario_id
 
 ***
 
 ### Plano de Conta
-
+> **Atributos**
+> - 
+> - 
+> -
 
 ***
 
 
 ### Lançamentos
+> **Atributos**
+> - 
+> - 
+> -
