@@ -18,3 +18,5 @@ A divisão do projeto foi feita por módulos de desenvolvimento, sendo que cada 
  - Adição de classes iniciais de DTO para alguns controllers da aplicação.
  - Refatoração das classes relacionadas a contas.
 > <a href="https://github.com/raulc27" title="GitHub">![Raul Castro](https://avatars.githubusercontent.com/u/13441634?s=50&u=f951a410999a649656a2d35a78429b255693b191&v=4) - Raul Castro</a>
+ - Edição da documentação
+ - Controller básico para requisição do usuário 
