@@ -32,6 +32,7 @@
 ### Plano de Conta (AccountPlan)
 
 > **Atributos**
+> - id :**Integer**
 > - usuario_id -> **Fk para classe User** 
 > - descricao :**String**
 
@@ -42,6 +43,7 @@
 ### Lançamentos (Transactions)
 
 > **Atributos**
+> - id :**Integer**
 > - id_plano_conta -> **Fk para classe AccountPlan** 
 > - id_conta_origem -> **Fk para classe Account** 
 > - id_conta_destino -> **Fk para classe Account** 
