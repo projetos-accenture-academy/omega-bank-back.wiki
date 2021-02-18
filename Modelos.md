@@ -19,12 +19,12 @@
 ### Conta
 
 > **Atributos**
-> - tipo
-> - numero
-> - saldo
-> - descricao
-> - transactions
+> - tipo :**String**
+> - numero :**String**
+> - saldo :**Double**
+> - descricao :**String**
 > - usuario_id
+>> - Usuario :**MODEL**
 
 ***
 
