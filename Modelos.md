@@ -3,20 +3,35 @@
 Models que dão forma à regra de negócios:
 
 
-## Usuario
+### Usuario
+> **Atributos**
+> *  cpf 
+> *  login 
+> *  nome 
+> *  senha
+> *  telefone
+
+
+
+***
+
+
+
+### Conta
 
 > **Atributos**
-> *  cpf :string
-> *  login :string
-> *  nome :string
+> - tipo
+> - numero
+> - saldo
+> - descricao
+> - usuario_id
+
+***
+
+### Plano de Conta
 
 
+***
 
 
-
-## Conta
-
-
-## Plano de Conta
-
-## Lançamentos
+### Lançamentos
