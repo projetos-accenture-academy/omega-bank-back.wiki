@@ -25,7 +25,7 @@
 > - numero :**String**
 > - saldo :**Double**
 > - descricao :**String**
-> - usuario_id -> **Fk para classe Usuario** 
+> - usuario -> **Fk para classe Usuario** 
 
 ***
 
@@ -33,7 +33,7 @@
 
 > **Atributos**
 > - id :**Integer**
-> - usuario_id -> **Fk para classe User** 
+> - user -> **Fk para classe User** 
 > - descricao :**String**
 
 
