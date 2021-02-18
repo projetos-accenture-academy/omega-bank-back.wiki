@@ -2,8 +2,9 @@
 
 
 
-### Usuario
+### Usuario (User)
 > **Atributos**
+> *  id :**Integer**
 > *  cpf :**String**
 > *  login :**String**    
 > *  nome :**String**     
@@ -19,30 +20,30 @@
 ### Conta
 
 > **Atributos**
+> - id :**Integer**
 > - tipo :**String**
 > - numero :**String**
 > - saldo :**Double**
 > - descricao :**String**
-> - usuario_id
->> - Usuario :**MODEL**
+> - usuario_id -> **Fk para classe Usuario** 
 
 ***
 
-### Plano de Conta
+### Plano de Conta (AccountPlan)
 
 > **Atributos**
-> - usuario_id
-> - descricao
+> - usuario_id -> **Fk para classe User** 
+> - descricao :**String**
 
 
 ***
 
 
-### Lançamentos
+### Lançamentos (Transactions)
 
 > **Atributos**
-> - id_plano_conta
-> - id_conta_origem
-> - id_conta_destino
-> - data (Date)
-> - valor
+> - id_plano_conta -> **Fk para classe AccountPlan** 
+> - id_conta_origem -> **Fk para classe Account** 
+> - id_conta_destino -> **Fk para classe Account** 
+> - data :**LocalDate**
+> - valor :**Double**
