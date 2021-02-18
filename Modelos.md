@@ -44,8 +44,8 @@
 
 > **Atributos**
 > - id :**Integer**
-> - id_plano_conta -> **Fk para classe AccountPlan** 
-> - id_conta_origem -> **Fk para classe Account** 
-> - id_conta_destino -> **Fk para classe Account** 
+> - accountPlan -> **Fk para classe AccountPlan** 
+> - sourceAccount -> **Fk para classe Account** 
+> - destinationAccount -> **Fk para classe Account** 
 > - data :**LocalDate**
 > - valor :**Double**
