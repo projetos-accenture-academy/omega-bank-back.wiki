@@ -2,9 +2,16 @@ A divisão do projeto foi feita por módulos de desenvolvimento, sendo que cada 
 
 - <a href="https://github.com/alecanutto" title="GitHub">Alessandra Canuto</a>
 	- Responsável pela criação dos usuários e seus testes unitários
+
 - <a href="https://github.com/bconfessor" title="GitHub">Brian Confessor</a>
-	- Responsável pela criação das partes que integram o módulo de Lançamentos
-        - Configuração inicial do banco de dados no Heroku
+	- Responsável geral pela criação do backend 
+	- Responsável pela implementação da segurança da aplicação, utilizando JWT e BCrypt para encriptação de senhas.
+	- Responsável pela criação do modelo inicial do domínio utilizado na construção da aplicação.
+	- Responsável pela implementação parcial de todas as partes que integram o módulo de Planos de Conta.
+	- Responsável pela criação de todas as partes que integram o módulo de Lançamentos.
+	- Responsável por parte da refatoração de DTOs para alguns controllers da aplicação.
+	- Responsável pela Configuração do banco de dados e deploy no Heroku.
+
 - <a href="https://github.com/kellisonjk" title="GitHub">José Kellison</a> 
 	- Responsável pela criação das partes que integram módulo de contas e seus testes unitários. 
 	- Configuração do ambiente de testes, utilizando o H2 como banco. 
